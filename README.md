@@ -1,7 +1,5 @@
-# EMOnster
-Emotion IN, Monster OUT
-# Emotion Monster 情绪怪兽
-
+# EMOnster 情绪怪兽
+> Emotion IN, Monster OUT
 > Feed your bad emotions to a monster. Watch it grow.
 >
 > 把你的坏情绪喂给一只怪兽，看它长大。
@@ -14,9 +12,9 @@ Emotion Monster is an experimental emotional tool disguised as a digital pet. In
 
 情绪怪兽是一个伪装成电子宠物的情绪实验工具。你不需要压抑或"修复"负面情绪——只需要把感受打出来，一只程序生成的怪兽就会吸收它、进化、变成你所有经历的视觉化肖像。
 
-**One monster per user. One relationship.**
+**One monster per moment, per day, One relationship.**
 
-**每个人只有一只怪兽，一段关系。**
+**一只怪兽可以是一个瞬间的坏情绪，某一天的焦虑，一段关系发生冲突后的伤感。**
 
 ---
 
@@ -24,9 +22,9 @@ Emotion Monster is an experimental emotional tool disguised as a digital pet. In
 
 ### Feed 喂食
 
-Type anything you feel into the text box. Press Enter. The system detects which emotion channel your text hits, transforms it into a shaped food item, and the monster eats it.
+Super easy. Type anything you feel into the text box. Press Enter. The system detects which emotion channel your text hits, transforms it into a shaped food item, and the monster eats it.
 
-在文本框里打出你的感受，按回车。系统会识别你的文字命中了哪个情绪通道，把它变成一个有形状的食物，怪兽会吃掉它。
+无敌简单，只需在文本框里打出你的感受，按回车。系统会识别你的文字命中了哪个情绪通道，把它变成一个有形状的食物，怪兽会吃掉它。
 
 ### 5 Emotion Channels 五个情绪通道
 
@@ -42,9 +40,9 @@ Type anything you feel into the text box. Press Enter. The system detects which 
 
 The monster's body size caps early (~10 feeds). After that, every feed adds visual complexity instead of making it bigger. Two people who feed the same number of times but with different emotions will have completely different monsters.
 
-怪兽体积很快就会封顶（约 10 次喂食）。之后每次喂食只增加视觉复杂度。两个人喂同样多次但情绪不同，怪兽会完全不同。
+怪兽体积很快就会封顶（约 10 次喂食）。之后每次喂食会一句输入内容来随机提高视觉复杂度。两个人喂同样多次但情绪不同，怪兽会完全不同，自由度极高。
 
-**Emotion-driven features 情绪驱动的特征：**
+**Emotion-driven features 某些情绪驱动的小彩蛋：**
 
 - Rage > 40 → horns 角 | > 100 → crown 皇冠
 - Dread > 60 → third eye 第三只眼 | > 120 → scatter eyes 身上长眼
@@ -62,7 +60,7 @@ The monster's body size caps early (~10 feeds). After that, every feed adds visu
 
 ### Kill & Fossilize 杀死 & 化石化
 
-When you're ready to let go, you can kill the monster. It doesn't just disappear — it crystallizes into a fossil whose shape and color are determined by its emotional DNA.
+When you're ready to say goodbye to your emonster, you can kill it. It doesn't just disappear — it crystallizes into a fossil whose shape and color are determined by its emotional DNA.
 
 当你准备放手，可以杀掉怪兽。它不会简单消失——它会结晶成一颗化石，形状和颜色由它的情绪 DNA 决定。
 
